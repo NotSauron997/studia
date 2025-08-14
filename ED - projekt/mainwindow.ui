@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>650</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>k-NN Classifier</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QToolBar" name="toolBar">
+      <property name="movable">
+       <bool>false</bool>
+      </property>
+      <property name="allowedAreas">
+       <set>Qt::TopToolBarArea</set>
+      </property>
+      <property name="toolButtonStyle">
+       <enum>Qt::ToolButtonTextBesideIcon</enum>
+      </property>
+      <attribute name="toolBarSeparator">
+       <bool>true</bool>
+      </attribute>
+      <widget class="QPushButton" name="loadButton">
+       <property name="text">
+        <string>Wczytaj dane</string>
+       </property>
+      </widget>
+      <widget class="QWidget" name="spacer" native="true">
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Expanding" vsizetype="Preferred">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label">
+       <property name="text">
+        <string>Liczba sąsiadów (k):</string>
+       </property>
+      </widget>
+      <widget class="QSpinBox" name="kSpinBox">
+       <property name="minimum">
+        <number>1</number>
+       </property>
+       <property name="maximum">
+        <number>20</number>
+       </property>
+       <property name="value">
+        <number>3</number>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_2">
+       <property name="text">
+        <string>Metryka:</string>
+       </property>
+      </widget>
+      <widget class="QComboBox" name="metricComboBox">
+       <item>
+        <property name="text">
+         <string>Euklidesowa</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Miejska</string>
+        </property>
+       </item>
+      </widget>
+      <widget class="QLabel" name="label_3">
+       <property name="text">
+        <string>Głosowanie:</string>
+       </property>
+      </widget>
+      <widget class="QComboBox" name="votingComboBox">
+       <item>
+        <property name="text">
+         <string>Proste</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Ważone</string>
+        </property>
+       </item>
+      </widget>
+     </widget>
+    </item>
+    <item>
+     <widget class="QFrame" name="plotFrame">
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Sunken</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_2">
+       <item>
+        <widget class="QWidget" name="plotWidget" native="true"/>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
